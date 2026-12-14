@@ -42,5 +42,5 @@ Guided by the formal requirements outlined in `Blinkit_Business_Requirements.ppt
 5.  **Validation:** Cross-referenced all Power BI visual totals with results from `Blinkit_SQL_Validation.sql` to ensure 100% data accuracy
 
 ---
-**Developed by:** Varun SonaR  
+**Developed by:** Varun Sonar  
 **LinkedIn:** https://www.linkedin.com/in/varun-sonar-43944b456/
